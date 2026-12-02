@@ -1,2 +1,2 @@
-require "autoproj/gitorious"
-Autoproj.gitorious_server_configuration('GITHUB', 'github.com', :http_url => 'https://github.com')
+require_relative "compat/autoproj_yaml"
+AutoprojYAML.load_init(__dir__)

@@ -1,0 +1,1 @@
+AutoprojYAML.load_packages(__dir__)

@@ -1,0 +1,4 @@
+format: 1
+
+git_servers:
+  github: {host: github.com, http_url: https://github.com}
