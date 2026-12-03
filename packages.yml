@@ -287,5 +287,12 @@ packages:
   - name: simulation/orogen/mars_addons
     type: orogen
 
+  # Installed with its setup.py; dependencies in its manifest.xml. Not in the
+  # default selection (internal repository): list tools/pybob2 in the
+  # manifest's layout to get it.
+  - name: tools/pybob2
+    type: python
+    default: false
+
 metapackages:
   simulation/configmaps: [tools/configmaps]

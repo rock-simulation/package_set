@@ -64,3 +64,9 @@ version_control:
     - external/osgQt:
         github: rock-simulation/osgQt.git
         branch: topic/Qt4
+
+    # pybob2 (Python clone of autoproj), on DFKI's internal GitLab
+    - tools/pybob2:
+        type: git
+        url: git@git.hb.dfki.de:sw-backbone/testing/pybob2.git
+        branch: master
